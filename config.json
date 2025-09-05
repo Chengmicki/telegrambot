@@ -1,0 +1,23 @@
+{
+  "ui": {
+    "app_name": "The Veiled Ledger", 
+    "panel_intro": "📊 The Veiled Ledger – Active Panel"
+  },
+  "tiers": [
+    {"key":"insider","name":"💎 Insider","min_deposit":20000,"daily_pct":3.73,"duration":30,"mult":4.5,"switch_penalty":5},
+    {"key":"grandmaster","name":"🎯 Grandmaster","min_deposit":10000,"daily_pct":3.73,"duration":45,"mult":4.0,"switch_penalty":4},
+    {"key":"master","name":"⚡ Master","min_deposit":5000,"daily_pct":3.73,"duration":60,"mult":3.8,"switch_penalty":3},
+    {"key":"adept","name":"🔥 Adept","min_deposit":1000,"daily_pct":3.73,"duration":75,"mult":3.5,"switch_penalty":2},
+    {"key":"initiate","name":"🌟 Initiate","min_deposit":500,"daily_pct":3.73,"duration":90,"mult":3.2,"switch_penalty":1}
+  ],
+  "referral_percent": 5.0,
+  "wallets": {
+    "BTC":"btc_wallet_address_here",
+    "ETH":"eth_wallet_address_here"
+  },
+  "withdraw_message":"Withdrawals are processed to crypto wallets only. Admin approves final transfer.",
+  "ui_texts": {
+    "view_tiers_header":"Select Your Sovereign Tier & Reveal Hidden Info",
+    "tiers_intro":"Each Tier multiplies your energy flow x3 and unlocks exclusive perks."
+  }
+}
